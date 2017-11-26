@@ -7,5 +7,3 @@
 ![](http://www.plantuml.com/plantuml/png/SoWkIImgAStDuG8oIb8Ld4kBYbBpIeB1d6ek1OLehLW5NLqx1R_Kyk2Ir0AW29G55dNEpot8IIr93SX9h4mjAWQBMoaOwYaKfQPd5fUa5YaavkGe541a5HAJIpBpyug1Pc3JXsoURtuIp30ZDCDoWL9masgv75BpKe3E1m00)
 1. Регистрация действий игроков по мере их поступления
 2. Последовательная регистрация действий мобов
-
-## EndStep
